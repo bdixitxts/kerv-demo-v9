@@ -1,0 +1,22 @@
+# render.yaml — Render deployment configuration
+# Deploy this file to configure the backend service on Render
+
+services:
+  - type: web
+    name: kerv-backend
+    env: node
+    region: oregon
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PORT
+        value: 3001
+    # Disk for uploaded videos (persist across restarts on paid plan)
+    # On free plan: videos reset on restart — browser detection handles this
+    healthCheckPath: /health

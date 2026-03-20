@@ -1,0 +1,18 @@
+[
+  {
+    "id": "d10c95ca-d5af-493c-bca7-ae80a95affb7",
+    "filename": "1773988795286-syftbi9lcrm.mp4",
+    "originalName": "test-vdo-5.mp4",
+    "uploadedBy": "eef94ddd-b99f-4250-9b3b-e88882df7353",
+    "size": 110324805,
+    "status": "done",
+    "progress": 100,
+    "detectionCount": 37,
+    "uploadedAt": "2026-03-20T06:39:56.530Z",
+    "processedAt": "2026-03-20T06:41:24.709Z",
+    "metadataFile": "D:\\kerv-v9\\backend\\data\\metadata\\d10c95ca-d5af-493c-bca7-ae80a95affb7.json",
+    "duration": 54.47,
+    "error": null,
+    "isMock": false
+  }
+]

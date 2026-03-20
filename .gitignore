@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+.env.local
+.env.production
+backend/.env
+
+# Data files — these are ephemeral on Render
+# DO NOT ignore: we need the directory structure to be created
+# backend/data/ directories are created at runtime
+# But uploaded files and user data should NOT be in git
+backend/data/uploads/
+backend/data/metadata/
+# Keep data dir itself so git preserves the folder
+!backend/data/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+ai-pipeline/venv/
+ai-pipeline/__pycache__/
+*.pt

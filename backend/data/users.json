@@ -1,0 +1,20 @@
+[
+  {
+    "id": "eef94ddd-b99f-4250-9b3b-e88882df7353",
+    "email": "admin@kerv.demo",
+    "password": "$2a$10$AImmxsglehFFY54epquC/.crlhNWVD6cIS1.SE2UwUtVbRe.4SHvO",
+    "name": "Admin User",
+    "role": "admin",
+    "createdAt": "2026-03-20T05:34:57.225Z",
+    "videosProcessed": 1
+  },
+  {
+    "id": "dcbc1f0e-69d2-45cc-af0b-1255a97eb4f3",
+    "email": "viewer@kerv.demo",
+    "password": "$2a$10$Ef37x0tvebYXBF9SfUYfLOiRO1PDeDi7Iv3KM0ojiUGEQ9SMt7wDS",
+    "name": "Demo Viewer",
+    "role": "viewer",
+    "createdAt": "2026-03-20T05:34:57.300Z",
+    "videosProcessed": 0
+  }
+]
